@@ -1,5 +1,3 @@
-
-
 import React, { useState, useEffect } from 'react';
 import { LandingPage } from './pages/LandingPage';
 import { SendPage } from './pages/SendPage';
@@ -11,7 +9,7 @@ type View = 'landing' | 'send' | 'receive' | 'history';
 export default function App() {
   const [currentView, setCurrentView] = useState<View>('landing');
 
-  // Initialize ggwave in the background on load (optional, but good for perceived perf)
+  // Initialize  in the background on load (optional, but good for perceived perf)
   useEffect(() => {
     import('./audio/ggwaveManager').then(({ initGGWave }) => {
       initGGWave().catch(console.error);
