@@ -13,7 +13,7 @@ async function startServer() {
 
   app.use(express.json());
 
-  // API
+
   app.get("/api/health", (req, res) => {
     res.json({ status: "ok" });
   });
