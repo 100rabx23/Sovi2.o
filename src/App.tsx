@@ -6,6 +6,11 @@ import { HistoryPage } from './pages/HistoryPage';
 
 type View = 'landing' | 'send' | 'receive' | 'history';
 
+
+
+//12
+
+//222
 export default function App() {
   const [currentView, setCurrentView] = useState<View>('landing');
 
