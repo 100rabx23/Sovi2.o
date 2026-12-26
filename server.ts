@@ -5,10 +5,6 @@ import dotenv from "dotenv";
 
 import fs from "fs";
 
-
-
-
-//0000
 dotenv.config();
 
 async function startServer() {
